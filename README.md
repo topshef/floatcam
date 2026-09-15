@@ -1,5 +1,17 @@
 # FloatCam
 
+This repository contains two small Windows 11 utilities that are often used
+together while recording demonstrations:
+
+- **FloatCam** (this file, `floatcam.py`): an always-on-top floating webcam
+  overlay.
+- **[FloatKlapper](floatklapper/README.md)** (`floatklapper/`): a docked edge
+  control that records synchronised "Klippa Sidecar" telemetry (mouse, windows,
+  browser tab, visual sync markers) alongside any screen recording, for a later
+  automated video editor to consume.
+
+Both are Python/tkinter utilities packaged with PyInstaller in the same way.
+
 FloatCam is a minimal Windows floating-camera viewer designed to give a simple Loom-style camera overlay without the complexity of OBS.
 
 It displays a webcam as an always-on-top floating window with selectable shape, digital zoom, mirroring, resizing and an optional green border.

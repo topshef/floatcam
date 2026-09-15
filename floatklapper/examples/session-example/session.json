@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "markerProtocol": "KS1",
+  "app": {
+    "name": "FloatKlapper",
+    "version": "0.1.0"
+  },
+  "sessionId": "K7F429A",
+  "status": "complete",
+  "startUtc": "2026-09-15T15:02:13.456Z",
+  "endUtc": "2026-09-15T15:02:54.356Z",
+  "durationSeconds": 40.9,
+  "eventCount": 27,
+  "files": {
+    "events": "events.jsonl",
+    "manifest": "session.json"
+  },
+  "scenes": 2,
+  "syncMarkers": 1,
+  "synthetic": true,
+  "note": "Synthetic example produced by tests/test_viewer_and_config.py; a real session also carries windows/monitors/deviceId/telemetry fields (see docs/SCHEMA.md)."
+}

@@ -1,0 +1,27 @@
+{"v":1,"session":"K7F429A","seq":1,"t":0.0,"utc":"2026-09-15T15:02:13.456Z","source":"sidecar","type":"session.start","data":{"sessionId":"K7F429A"}}
+{"v":1,"session":"K7F429A","seq":2,"t":0.001,"utc":"2026-09-15T15:02:13.457Z","source":"sidecar","type":"sidecar.start","data":{"trigger":"button"}}
+{"v":1,"session":"K7F429A","seq":3,"t":0.034,"utc":"2026-09-15T15:02:13.490Z","source":"sidecar","type":"sync.visual","data":{"kind":"start","seq":0,"payload":"KS1:S:K7F429A:1:0","markerT":0.001,"bounds":[500,200,600,600]}}
+{"v":1,"session":"K7F429A","seq":4,"t":14.208,"utc":"2026-09-15T15:02:27.664Z","source":"windows","type":"window.foreground","data":{"hwnd":11,"pid":100,"process":"chrome.exe","title":"KPay Swap - Google Chrome","bounds":[400,60,1440,900],"frame":[408,60,1424,892],"state":"normal","monitor":0,"dpi":96}}
+{"v":1,"session":"K7F429A","seq":5,"t":14.214,"utc":"2026-09-15T15:02:27.670Z","source":"windows","type":"browser.tab.selected","data":{"browser":"chrome","hwnd":11,"tabTitle":"KPay Swap","tabIndex":2,"tabCount":5,"method":"uia"}}
+{"v":1,"session":"K7F429A","seq":6,"t":16.8,"utc":"2026-09-15T15:02:30.256Z","source":"windows","type":"mouse.down","data":{"button":"left","x":1241,"y":681,"target":{"hwnd":11,"sidecar":false}}}
+{"v":1,"session":"K7F429A","seq":7,"t":16.822,"utc":"2026-09-15T15:02:30.278Z","source":"windows","type":"mouse.up","data":{"button":"left","x":1241,"y":681,"target":{"hwnd":11,"sidecar":false}}}
+{"v":1,"session":"K7F429A","seq":8,"t":16.822,"utc":"2026-09-15T15:02:30.278Z","source":"windows","type":"mouse.click","data":{"button":"left","x":1241,"y":681,"durationMs":22,"target":{"hwnd":11,"sidecar":false}}}
+{"v":1,"session":"K7F429A","seq":9,"t":17.108,"utc":"2026-09-15T15:02:30.564Z","source":"windows","type":"mouse.drag.start","data":{"button":"left","x":1241,"y":681,"downT":17.05}}
+{"v":1,"session":"K7F429A","seq":10,"t":17.4,"utc":"2026-09-15T15:02:30.856Z","source":"windows","type":"mouse.drag.move","data":{"button":"left","x":1000,"y":500}}
+{"v":1,"session":"K7F429A","seq":11,"t":17.842,"utc":"2026-09-15T15:02:31.298Z","source":"windows","type":"window.moved","data":{"hwnd":11,"pid":100,"process":"chrome.exe","title":"KPay Swap - Google Chrome","bounds":[420,80,1440,900],"frame":[420,80,1400,900],"state":"normal","monitor":0,"dpi":96,"previousBounds":[400,60,1440,900]}}
+{"v":1,"session":"K7F429A","seq":12,"t":17.901,"utc":"2026-09-15T15:02:31.357Z","source":"windows","type":"mouse.drag.end","data":{"button":"left","startX":1241,"startY":681,"endX":852,"endY":391,"durationMs":851,"distance":486.5,"moves":12}}
+{"v":1,"session":"K7F429A","seq":13,"t":20.5,"utc":"2026-09-15T15:02:33.956Z","source":"windows","type":"browser.tab.selected","data":{"browser":"chrome","hwnd":11,"tabTitle":"Offline Signer","tabIndex":3,"tabCount":5,"method":"uia","url":"signer.local/verify"}}
+{"v":1,"session":"K7F429A","seq":14,"t":21.0,"utc":"2026-09-15T15:02:34.456Z","source":"windows","type":"mouse.wheel","data":{"x":900,"y":500,"axis":"vertical","delta":-120,"ticks":-1.0,"target":{"hwnd":11}}}
+{"v":1,"session":"K7F429A","seq":15,"t":24.0,"utc":"2026-09-15T15:02:37.456Z","source":"sidecar","type":"sync.visual","data":{"kind":"sync","seq":1,"payload":"KS1:Y:K7F429A:24000:1","markerT":24.0,"bounds":[1740,300,180,180]}}
+{"v":1,"session":"K7F429A","seq":16,"t":25.0,"utc":"2026-09-15T15:02:38.456Z","source":"sidecar","type":"sidecar.ui.open","data":{"bounds":[1730,400,190,215]}}
+{"v":1,"session":"K7F429A","seq":17,"t":25.5,"utc":"2026-09-15T15:02:38.956Z","source":"windows","type":"mouse.click","data":{"button":"left","x":1800,"y":450,"durationMs":30,"target":{"hwnd":99,"pid":4242,"sidecar":true}}}
+{"v":1,"session":"K7F429A","seq":18,"t":25.5,"utc":"2026-09-15T15:02:38.956Z","source":"sidecar","type":"sidecar.break","data":{"trigger":"button","scene":2}}
+{"v":1,"session":"K7F429A","seq":19,"t":25.5,"utc":"2026-09-15T15:02:38.956Z","source":"sidecar","type":"scene.break","data":{"scene":2}}
+{"v":1,"session":"K7F429A","seq":20,"t":30.0,"utc":"2026-09-15T15:02:43.456Z","source":"windows","type":"window.foreground","data":{"hwnd":22,"pid":200,"process":"windowsterminal.exe","title":"PowerShell","bounds":[0,0,900,700],"frame":[0,0,900,700],"state":"normal","monitor":0}}
+{"v":1,"session":"K7F429A","seq":21,"t":31.0,"utc":"2026-09-15T15:02:44.456Z","source":"windows","type":"keyboard.activity","data":{"state":"start"}}
+{"v":1,"session":"K7F429A","seq":22,"t":33.0,"utc":"2026-09-15T15:02:46.456Z","source":"windows","type":"keyboard.key","data":{"key":"Enter","modifiers":[],"chord":"Enter"}}
+{"v":1,"session":"K7F429A","seq":23,"t":34.5,"utc":"2026-09-15T15:02:47.956Z","source":"windows","type":"keyboard.activity","data":{"state":"stop","keys":14,"durationMs":2000}}
+{"v":1,"session":"K7F429A","seq":24,"t":35.0,"utc":"2026-09-15T15:02:48.456Z","source":"windows","type":"mouse.doubleclick","data":{"button":"left","x":300,"y":300,"target":{"hwnd":22}}}
+{"v":1,"session":"K7F429A","seq":25,"t":40.0,"utc":"2026-09-15T15:02:53.456Z","source":"sidecar","type":"sidecar.stop","data":{"trigger":"shortcut"}}
+{"v":1,"session":"K7F429A","seq":26,"t":40.03,"utc":"2026-09-15T15:02:53.486Z","source":"sidecar","type":"sync.visual","data":{"kind":"stop","seq":2,"payload":"KS1:E:K7F429A:40000:2","markerT":40.0,"bounds":[500,200,600,600]}}
+{"v":1,"session":"K7F429A","seq":27,"t":40.9,"utc":"2026-09-15T15:02:54.356Z","source":"sidecar","type":"session.stop","data":{"scenes":2,"syncMarkers":1}}

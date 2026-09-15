@@ -6,3 +6,4 @@ dist/
 build/
 *.spec
 !FloatCam.spec
+!floatklapper/FloatKlapper.spec
