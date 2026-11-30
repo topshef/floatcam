@@ -1,6 +1,7 @@
 import tkinter as tk
 from PIL import Image, ImageTk, ImageDraw
 import subprocess
+import sys
 import threading
 
 CAMERA = "Digital Microscope"
@@ -21,6 +22,10 @@ RESIZE_ZONE = 20
 
 # Deliberately weird colour used only as the Windows transparency key.
 TRANSPARENT_COLOR = "#010203"
+
+# Hide the window from screen recordings and screenshots (OBS, Loom, Monty, Snipping Tool), while you
+# still see it. Start with it on: py floatcam.py --hidden
+HIDDEN_FROM_CAPTURE = "--hidden" in sys.argv
 
 process = None
 latest_frame = None
@@ -274,6 +279,49 @@ def set_zoom(value):
 def toggle_border():
     global BORDER
     BORDER = not BORDER
+
+
+def set_hidden_from_capture(on):
+    """Windows 10 2004 or later: WDA_EXCLUDEFROMCAPTURE keeps the window out of every screen grab.
+    Returns whether Windows agreed."""
+    if sys.platform != "win32":
+        return False
+
+    import ctypes
+    from ctypes import wintypes
+
+    user32 = ctypes.WinDLL("user32", use_last_error=True)
+    user32.GetAncestor.argtypes = [wintypes.HWND, wintypes.UINT]
+    user32.GetAncestor.restype = wintypes.HWND
+    user32.SetWindowDisplayAffinity.argtypes = [wintypes.HWND, wintypes.DWORD]
+    user32.SetWindowDisplayAffinity.restype = wintypes.BOOL
+
+    hwnd = user32.GetAncestor(root.winfo_id(), 2)  # GA_ROOT: the window itself
+
+    return bool(
+        user32.SetWindowDisplayAffinity(
+            hwnd,
+            0x11 if on else 0  # WDA_EXCLUDEFROMCAPTURE, or WDA_NONE
+        )
+    )
+
+
+def toggle_hidden_from_capture():
+    global HIDDEN_FROM_CAPTURE
+
+    HIDDEN_FROM_CAPTURE = hidden_var.get()
+    apply_hidden_from_capture()
+
+
+def apply_hidden_from_capture():
+    ok = set_hidden_from_capture(HIDDEN_FROM_CAPTURE)
+
+    if HIDDEN_FROM_CAPTURE and not ok:
+        print("FloatCam: Windows would not hide the window from screen recordings")
+
+    root.title(
+        "FloatCam (hidden from recordings)" if HIDDEN_FROM_CAPTURE and ok else "FloatCam"
+    )
 
 
 def quit_app():
@@ -532,6 +580,17 @@ menu.add_command(
     command=start_camera
 )
 
+hidden_var = tk.BooleanVar(
+    root,
+    HIDDEN_FROM_CAPTURE
+)
+
+menu.add_checkbutton(
+    label="Hide from screen recording",
+    variable=hidden_var,
+    command=toggle_hidden_from_capture
+)
+
 menu.add_separator()
 
 menu.add_command(
@@ -578,4 +637,8 @@ root.protocol(
 
 start_camera()
 update()
+root.after(
+    300,
+    apply_hidden_from_capture
+)
 root.mainloop()

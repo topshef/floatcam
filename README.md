@@ -79,6 +79,17 @@ FloatCam currently expects FFmpeg to be available on PATH.
 - Drag the camera window to move it
 - Drag from the bottom-right corner to resize
 - Right-click for shape, zoom, border, mirror and camera controls
+- Right-click, **Hide from screen recording** to keep FloatCam out of recordings and screenshots while you
+  still see it (Windows 10 2004 or later). Start with it on: `py floatcam.py --hidden`
+
+## With Monty
+
+Monty saves a frame whenever the screen changes, so a live camera window on a recorded screen would make it
+save one every second. Hide FloatCam from screen recording, or keep it on a screen Monty isn't recording.
+
+A camera can only be open in one program at a time. To keep the video of you with a Monty recording, tick
+**Camera** on Monty's panel instead: Monty then records the camera and shows its own round preview, hidden from
+recordings in the same way. Close FloatCam first.
 - Press `Esc` to exit
 
 ## Status
